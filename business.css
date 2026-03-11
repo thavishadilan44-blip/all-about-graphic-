@@ -1,0 +1,131 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:#f4f6fb;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+background: linear-gradient(135deg,#005bea,#00c6fb);
+color:white;
+text-align:center;
+padding:70px 20px;
+}
+
+header h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:18px;
+opacity:0.9;
+}
+
+/* NAVIGATION */
+
+nav{
+background:white;
+padding:15px;
+text-align:center;
+box-shadow:0 2px 8px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#0077ff;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 10%;
+text-align:center;
+}
+
+section h2{
+font-size:30px;
+margin-bottom:20px;
+}
+
+/* SERVICES */
+
+.services{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+width:250px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 30px rgba(0,0,0,0.12);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#0077ff;
+}
+
+/* CONTACT */
+
+#contact p{
+margin:8px 0;
+font-size:17px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:30px;
+}
+
+.services{
+flex-direction:column;
+align-items:center;
+}
+
+section{
+padding:60px 6%;
+}
+
+}
